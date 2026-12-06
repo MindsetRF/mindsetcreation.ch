@@ -27,8 +27,17 @@ body {
   font-size: 17px;
   line-height: 1.6;
   color: var(--texte);
-  background: linear-gradient(170deg, var(--violet) 0%, #4a2bc0 45%, var(--violet-fonce) 100%) fixed;
+  background: var(--violet-fonce);
   min-height: 100vh;
+}
+
+/* Image de fond Mindset Création, voilée de violet pour que le texte reste lisible */
+body::before {
+  content: "";
+  position: fixed; inset: 0; z-index: -1;
+  background:
+    linear-gradient(170deg, rgba(106,61,232,.55) 0%, rgba(74,43,192,.45) 45%, rgba(42,21,128,.70) 100%),
+    url("img/fond_mindset.jpg") center 40% / cover no-repeat;
 }
 
 .arc { height: 6px; background: linear-gradient(90deg, var(--do), var(--re), var(--mi), var(--fa), var(--sol), var(--la), var(--si)); }
