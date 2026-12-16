@@ -101,7 +101,7 @@ h1, h2, h3 { font-family: "Comic Neue", system-ui, sans-serif; line-height: 1.2;
 .atouts li:nth-child(7n+7) { border-color: var(--si); }
 .atouts strong { display: block; color: var(--violet-fonce); }
 
-.app-liste { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+.app-liste { display: grid; grid-template-columns: 1fr; gap: 18px; } /* les applications l'une sous l'autre (demande Marcos) */
 .app-carte { display: flex; gap: 16px; align-items: center; text-decoration: none; color: inherit; background: #f5f1ff; border-radius: 18px; padding: 16px; border: 2px solid transparent; }
 .app-carte:hover { border-color: var(--violet); }
 .app-carte img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
@@ -125,11 +125,11 @@ html:not([lang="en"]) [data-l="en"],
 html:not([lang="pt"]) [data-l="pt"],
 html:not([lang="it"]) [data-l="it"] { display: none !important; }
 
-/* Fond de Noël sur ordinateur (choix 2 de Marcos) : image ENTIÈRE sur tout l'écran, étirée, rien de coupé */
+/* Fond de Noël sur ordinateur (image large de Marcos) : image ENTIÈRE sur tout l'écran, rien de coupé */
 @media (min-aspect-ratio: 1/1) {
   body::before {
     background:
       linear-gradient(170deg, rgba(106,61,232,.30) 0%, rgba(42,21,128,.45) 100%),
-      url("img/fond_noel.jpg") center / 100% 100% no-repeat;
+      url("img/fond_noel_large.jpg") center / 100% 100% no-repeat;
   }
 }
