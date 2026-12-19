@@ -9,7 +9,7 @@
 <meta name="titre-pt" content="Piano 4 Junior – Mindset Création">
 <meta name="titre-it" content="Piano 4 Junior – Mindset Création">
 <meta name="description" content="Piano 4 Junior : entraîne-toi au piano, améliore ta technique : 30 musiques, mode Aventure, sans publicité.">
-<link rel="icon" href="img/favicon_64.png">
+<link rel="icon" href="img/favicon_junior_64.png">
 <link rel="stylesheet" href="../style.css">
 <style>
 .j-hero{text-align:center;color:#fff;padding:18px 0 30px}
@@ -22,6 +22,10 @@
 .j-grille figcaption{text-align:center;font-weight:700;color:var(--violet-fonce);margin-top:6px;font-size:15px}
 @media(max-width:860px){.j-grille{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.j-grille{grid-template-columns:1fr}}
+.j-altas{display:flex;justify-content:center;gap:16px;margin-bottom:18px}
+.j-altas figure{margin:0;width:min(300px,48%)}
+.j-altas img{width:100%;height:auto;border-radius:16px;box-shadow:0 6px 18px rgba(0,0,0,.25);display:block}
+.j-altas figcaption{text-align:center;font-weight:700;color:var(--violet-fonce);margin-top:6px;font-size:15px}
 .j-dispo{text-align:center}
 .j-dispo .liens{justify-content:center}
 </style>
@@ -29,7 +33,7 @@
 <body>
 <div class="arc"></div>
 <header class="haut">
-  <a class="marque" href="../"><img src="img/icone_256.png" alt=""> Mindset Création</a>
+  <a class="marque" href="../"><img src="img/icone_junior_256.png" alt=""> Mindset Création</a>
   <nav class="langues" aria-label="Langue">
     <button type="button" data-choix="fr" aria-pressed="true">Français</button>
     <button type="button" data-choix="en" aria-pressed="false">English</button>
@@ -54,37 +58,53 @@
   </section>
 
   <section class="carte">
+    <div class="j-altas" data-l="fr">
+      <figure><img src="img/j86_1_fr.jpg" alt="Mindset Création" loading="lazy"><figcaption>Mindset Création</figcaption></figure>
+      <figure><img src="img/j86_2_fr.jpg" alt="Choisis ta langue" loading="lazy"><figcaption>Choisis ta langue</figcaption></figure>
+    </div>
     <div class="j-grille" data-l="fr">
-      <figure><img src="img/1_fr.jpg" alt="Joue ce que tu as appris" loading="lazy"><figcaption>Joue ce que tu as appris</figcaption></figure>
-      <figure><img src="img/2_fr.jpg" alt="Mode Aventure" loading="lazy"><figcaption>Mode Aventure</figcaption></figure>
-      <figure><img src="img/3_fr.jpg" alt="Les 8 niveaux" loading="lazy"><figcaption>Les 8 niveaux</figcaption></figure>
-      <figure><img src="img/4_fr.jpg" alt="Tes notes sur la portée" loading="lazy"><figcaption>Tes notes sur la portée</figcaption></figure>
-      <figure><img src="img/5_fr.jpg" alt="30 musiques" loading="lazy"><figcaption>30 musiques</figcaption></figure>
-      <figure><img src="img/6_fr.jpg" alt="Joue avec de l'aide" loading="lazy"><figcaption>Joue avec de l'aide</figcaption></figure>
+      <figure><img src="img/j86_3_fr.jpg" alt="30 musiques" loading="lazy"><figcaption>30 musiques</figcaption></figure>
+      <figure><img src="img/j86_4_fr.jpg" alt="Écoute la musique" loading="lazy"><figcaption>Écoute la musique</figcaption></figure>
+      <figure><img src="img/j86_5_fr.jpg" alt="Joue avec de l'aide" loading="lazy"><figcaption>Joue avec de l'aide</figcaption></figure>
+      <figure><img src="img/j86_6_fr.jpg" alt="Mode Aventure : 8 niveaux" loading="lazy"><figcaption>Mode Aventure : 8 niveaux</figcaption></figure>
+      <figure><img src="img/j86_7_fr.jpg" alt="À toi de jouer" loading="lazy"><figcaption>À toi de jouer</figcaption></figure>
+      <figure><img src="img/j86_8_fr.jpg" alt="Bravo !" loading="lazy"><figcaption>Bravo !</figcaption></figure>
+    </div>
+    <div class="j-altas" data-l="en">
+      <figure><img src="img/j86_1_en.jpg" alt="Mindset Création" loading="lazy"><figcaption>Mindset Création</figcaption></figure>
+      <figure><img src="img/j86_2_en.jpg" alt="Choose your language" loading="lazy"><figcaption>Choose your language</figcaption></figure>
     </div>
     <div class="j-grille" data-l="en">
-      <figure><img src="img/1_en.jpg" alt="Play what you've learned" loading="lazy"><figcaption>Play what you've learned</figcaption></figure>
-      <figure><img src="img/2_en.jpg" alt="Adventure mode" loading="lazy"><figcaption>Adventure mode</figcaption></figure>
-      <figure><img src="img/3_en.jpg" alt="The 8 levels" loading="lazy"><figcaption>The 8 levels</figcaption></figure>
-      <figure><img src="img/4_en.jpg" alt="Your notes on the staff" loading="lazy"><figcaption>Your notes on the staff</figcaption></figure>
-      <figure><img src="img/5_en.jpg" alt="30 songs" loading="lazy"><figcaption>30 songs</figcaption></figure>
-      <figure><img src="img/6_en.jpg" alt="Play with help" loading="lazy"><figcaption>Play with help</figcaption></figure>
+      <figure><img src="img/j86_3_en.jpg" alt="30 songs" loading="lazy"><figcaption>30 songs</figcaption></figure>
+      <figure><img src="img/j86_4_en.jpg" alt="Listen to the song" loading="lazy"><figcaption>Listen to the song</figcaption></figure>
+      <figure><img src="img/j86_5_en.jpg" alt="Play with help" loading="lazy"><figcaption>Play with help</figcaption></figure>
+      <figure><img src="img/j86_6_en.jpg" alt="Adventure mode: 8 levels" loading="lazy"><figcaption>Adventure mode: 8 levels</figcaption></figure>
+      <figure><img src="img/j86_7_en.jpg" alt="Your turn to play" loading="lazy"><figcaption>Your turn to play</figcaption></figure>
+      <figure><img src="img/j86_8_en.jpg" alt="Well done!" loading="lazy"><figcaption>Well done!</figcaption></figure>
+    </div>
+    <div class="j-altas" data-l="pt">
+      <figure><img src="img/j86_1_pt.jpg" alt="Mindset Création" loading="lazy"><figcaption>Mindset Création</figcaption></figure>
+      <figure><img src="img/j86_2_pt.jpg" alt="Escolhe a tua língua" loading="lazy"><figcaption>Escolhe a tua língua</figcaption></figure>
     </div>
     <div class="j-grille" data-l="pt">
-      <figure><img src="img/1_pt.jpg" alt="Toca o que aprendeste" loading="lazy"><figcaption>Toca o que aprendeste</figcaption></figure>
-      <figure><img src="img/2_pt.jpg" alt="Modo Aventura" loading="lazy"><figcaption>Modo Aventura</figcaption></figure>
-      <figure><img src="img/3_pt.jpg" alt="Os 8 níveis" loading="lazy"><figcaption>Os 8 níveis</figcaption></figure>
-      <figure><img src="img/4_pt.jpg" alt="As tuas notas na pauta" loading="lazy"><figcaption>As tuas notas na pauta</figcaption></figure>
-      <figure><img src="img/5_pt.jpg" alt="30 músicas" loading="lazy"><figcaption>30 músicas</figcaption></figure>
-      <figure><img src="img/6_pt.jpg" alt="Toca com ajuda" loading="lazy"><figcaption>Toca com ajuda</figcaption></figure>
+      <figure><img src="img/j86_3_pt.jpg" alt="30 músicas" loading="lazy"><figcaption>30 músicas</figcaption></figure>
+      <figure><img src="img/j86_4_pt.jpg" alt="Ouve a música" loading="lazy"><figcaption>Ouve a música</figcaption></figure>
+      <figure><img src="img/j86_5_pt.jpg" alt="Toca com ajuda" loading="lazy"><figcaption>Toca com ajuda</figcaption></figure>
+      <figure><img src="img/j86_6_pt.jpg" alt="Modo Aventura: 8 níveis" loading="lazy"><figcaption>Modo Aventura: 8 níveis</figcaption></figure>
+      <figure><img src="img/j86_7_pt.jpg" alt="A tua vez de tocar" loading="lazy"><figcaption>A tua vez de tocar</figcaption></figure>
+      <figure><img src="img/j86_8_pt.jpg" alt="Boa!" loading="lazy"><figcaption>Boa!</figcaption></figure>
+    </div>
+    <div class="j-altas" data-l="it">
+      <figure><img src="img/j86_1_it.jpg" alt="Mindset Création" loading="lazy"><figcaption>Mindset Création</figcaption></figure>
+      <figure><img src="img/j86_2_it.jpg" alt="Scegli la tua lingua" loading="lazy"><figcaption>Scegli la tua lingua</figcaption></figure>
     </div>
     <div class="j-grille" data-l="it">
-      <figure><img src="img/1_it.jpg" alt="Suona ciò che hai imparato" loading="lazy"><figcaption>Suona ciò che hai imparato</figcaption></figure>
-      <figure><img src="img/2_it.jpg" alt="Modalità Avventura" loading="lazy"><figcaption>Modalità Avventura</figcaption></figure>
-      <figure><img src="img/3_it.jpg" alt="Gli 8 livelli" loading="lazy"><figcaption>Gli 8 livelli</figcaption></figure>
-      <figure><img src="img/4_it.jpg" alt="Le tue note sul pentagramma" loading="lazy"><figcaption>Le tue note sul pentagramma</figcaption></figure>
-      <figure><img src="img/5_it.jpg" alt="30 brani" loading="lazy"><figcaption>30 brani</figcaption></figure>
-      <figure><img src="img/6_it.jpg" alt="Suona con aiuto" loading="lazy"><figcaption>Suona con aiuto</figcaption></figure>
+      <figure><img src="img/j86_3_it.jpg" alt="30 brani" loading="lazy"><figcaption>30 brani</figcaption></figure>
+      <figure><img src="img/j86_4_it.jpg" alt="Ascolta il brano" loading="lazy"><figcaption>Ascolta il brano</figcaption></figure>
+      <figure><img src="img/j86_5_it.jpg" alt="Suona con aiuto" loading="lazy"><figcaption>Suona con aiuto</figcaption></figure>
+      <figure><img src="img/j86_6_it.jpg" alt="Modalità Avventura: 8 livelli" loading="lazy"><figcaption>Modalità Avventura: 8 livelli</figcaption></figure>
+      <figure><img src="img/j86_7_it.jpg" alt="Tocca a te" loading="lazy"><figcaption>Tocca a te</figcaption></figure>
+      <figure><img src="img/j86_8_it.jpg" alt="Bravo!" loading="lazy"><figcaption>Bravo!</figcaption></figure>
     </div>
   </section>
 
